@@ -1,6 +1,6 @@
 <template>
-    <div id="app">
-        <body>
+    <div class="section-app">
+        <div class="section-body">
             <section>
                 <div class="categories-title">
                     <span >DESTAQUES</span>
@@ -70,7 +70,7 @@
                     </div>
                 </div>
             </section>
-        </body>
+        </div>
     </div>
 </template>
 
@@ -83,14 +83,14 @@ export default {
 </script>
 
 <style scoped>
-#app{
+.section-app {
     font-family: Arial, sans-serif;
     justify-content: center;
     padding: 25px;
     background-color: white;
 }
 
-body{
+.section-body {
     font-family: Arial, sans-serif;
     box-sizing: unset;
 }

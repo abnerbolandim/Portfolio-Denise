@@ -1,6 +1,6 @@
 <template>
-    <div id="app">
-        <body>
+    <div class="section-app">
+        <div class="section-body">
             <section>
                 <div class="card text-center">
                     <div class="card-body">
@@ -12,7 +12,7 @@
                     </div>
                 </div>
             </section>
-        </body>
+        </div>
     </div>
 </template>
 
@@ -25,14 +25,14 @@ export default {
 </script>
 
 <style scoped>
-#app{
+.section-app {
     font-family: Arial, sans-serif;
     justify-content: center;
     padding: 35px;
     background-color: #d8557b;
 }
 
-body{
+.section-body {
     font-family: Arial, sans-serif;
     box-sizing: unset;
 }

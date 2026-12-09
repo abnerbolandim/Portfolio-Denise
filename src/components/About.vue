@@ -1,7 +1,7 @@
 <template>
     <section id="about">
-        <div id="app">
-            <body>
+        <div class="section-app">
+            <div class="section-body">
                 <section>
                     <div class="row row01">
                         <div class="about-title">
@@ -54,7 +54,7 @@
                     </div>
                     <div class="parallax-img"></div>
                 </section>
-            </body>
+            </div>
         </div>
     </section>
 </template>
@@ -68,14 +68,14 @@ export default {
 </script>
 
 <style scoped>
-#app{
+.section-app {
     font-family: Arial, sans-serif;
     justify-content: center;
     /* padding: 25px; */
     background-color: #e8dddd;
 }
 
-body{
+.section-body {
     font-family: Arial, sans-serif;
     box-sizing: unset;
 }

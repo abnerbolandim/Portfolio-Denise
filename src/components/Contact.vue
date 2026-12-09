@@ -1,6 +1,6 @@
 <template>
   <section id="contact">
-    <div id="app">
+    <div class="section-app">
       <!-- Mapa do Leaflet -->
       <div id="map" class="map-container"></div>
   
@@ -72,7 +72,7 @@
 
   
   <style scoped>
-  #app {
+  .section-app {
     font-family: Arial, sans-serif;
     background-color: #e8dddd;
   }

@@ -29,7 +29,8 @@ export default {
 </script>
 
 <style>
-#app{
+#app,
+.section-app {
   overflow-x: hidden;
 }
 </style>

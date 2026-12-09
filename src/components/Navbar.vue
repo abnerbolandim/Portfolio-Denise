@@ -1,10 +1,7 @@
 <template>
 	<section id="navbar">
-		<div id="app">
-		<head>
-			<link rel="icon" href="../assets/IconDeniseBlack.png">
-		</head>
-			<body> 
+		<div class="section-app">
+			<div class="section-body">
 
 				<div class="text-top-header">
 					<a>FAÇA AGORA MESMO SEU <strong>PEDIDO ONLINE</strong></a>
@@ -85,7 +82,7 @@
 					</div>
 				</section>
 
-			</body>
+			</div>
 		</div>
 	</section>
 </template>
@@ -97,13 +94,12 @@ export default {
 </script>
 
 <style scoped>
-html,
-body {
+.section-body {
     overflow-x: hidden;
     scroll-behavior: smooth;
 }
 
-body {
+.section-body {
 	background-color: #e8dddd;
     font-family: Arial, sans-serif;
     box-sizing: unset;

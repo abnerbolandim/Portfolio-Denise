@@ -1,7 +1,7 @@
 <template>
     <section id="products">
-        <div id="app">
-            <body>
+        <div class="section-app">
+            <div class="section-body">
                 <section>
                     <img src="../assets/wavesOpacity.svg" class="shape-divider" alt="">
                     <div class="products-title">
@@ -27,7 +27,7 @@
                     </div>
                     <div class="parallax-img"></div>
                 </section>
-            </body>
+            </div>
         </div>
     </section>
 </template>
@@ -41,14 +41,14 @@ export default {
 </script>
 
 <style scoped>
-#app{
+.section-app {
     font-family: Arial, sans-serif;
     justify-content: center;
     /* padding: 25px; */
     background-color: #e8dddd;
 }
 
-body{
+.section-body {
     font-family: Arial, sans-serif;
     box-sizing: unset;
 }
